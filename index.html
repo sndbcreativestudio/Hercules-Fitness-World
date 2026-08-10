@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hercules Fitness World — Gym in Suri | Built For Strength</title>
+  <meta name="description" content="Hercules Fitness World is Suri's premier powerhouse gym for serious strength training, muscle building, fat loss, and athletic performance. 4.8★ Rating with 82+ Reviews." />
+  <meta name="keywords" content="Hercules Fitness World, Gym in Suri, Suri Gym, Fitness Center Suri, Bodybuilding Suri, Personal Training Suri, Strength Gym Suri" />
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Hercules Fitness World — Gym, Suri" />
+  <meta property="og:description" content="A powerhouse gym built for members who train seriously. Advanced strength equipment, personal training, and results-focused programs." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=1200" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- JavaScript -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919126524729" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+    💬
+  </a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#" class="brand-logo">
+        <div class="brand-icon">H</div>
+        <div>
+          <div class="brand-title">HERCULES</div>
+          <div class="brand-subtitle">FITNESS WORLD · SURI</div>
+        </div>
+      </a>
+
+      <button class="mobile-toggle" id="mobileNavToggle" aria-label="Toggle Navigation">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#facilities" class="nav-link">Facilities</a></li>
+        <li><a href="#programs" class="nav-link">Programs</a></li>
+        <li><a href="#timings" class="nav-link">Timings</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#membership-form" class="nav-link">Join Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:+919126524729" class="btn btn-outline-gold" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+          📞 Call
+        </a>
+        <a href="#membership-form" class="btn btn-gold" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">
+          💪 Join Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span>⭐⭐⭐⭐⭐</span>
+          <strong>4.8★ Rating</strong> · <span>82+ Google Reviews</span>
+        </div>
+
+        <h1 class="hero-title">HERCULES FITNESS WORLD</h1>
+        <div class="hero-subtitle">BUILT FOR STRENGTH. DRIVEN BY RESULTS.</div>
+
+        <p class="hero-description">
+          A serious training destination in Suri for individuals committed to strength, fitness, performance, and long-term transformation.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#membership-form" class="btn btn-gold">💪 Join Now</a>
+          <a href="tel:+919126524729" class="btn btn-navy">📞 Call Now</a>
+          <a href="https://wa.me/919126524729" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">💬 WhatsApp</a>
+        </div>
+
+        <div id="liveGymStatus" class="status-pill">
+          <span class="status-dot"></span>
+          <span>Checking Live Status...</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature Power Strip -->
+  <section class="power-strip">
+    <div class="container">
+      <div class="power-grid">
+        <div class="power-item">
+          <div class="power-icon">⭐</div>
+          <div class="power-title">4.8★ RATING</div>
+          <div class="power-sub">Top Rated Gym in Suri</div>
+        </div>
+        <div class="power-item">
+          <div class="power-icon">👥</div>
+          <div class="power-title">82+ REVIEWS</div>
+          <div class="power-sub">Verified Google Reviews</div>
+        </div>
+        <div class="power-item">
+          <div class="power-icon">🏋</div>
+          <div class="power-title">ADVANCED EQUIPMENT</div>
+          <div class="power-sub">Pro Heavy Duty Machines</div>
+        </div>
+        <div class="power-item">
+          <div class="power-icon">💪</div>
+          <div class="power-title">STRENGTH EXPERTS</div>
+          <div class="power-sub">Certified Trainers</div>
+        </div>
+        <div class="power-item">
+          <div class="power-icon">⚡</div>
+          <div class="power-title">PERFORMANCE FOCUS</div>
+          <div class="power-sub">Goal Oriented Training</div>
+        </div>
+        <div class="power-item">
+          <div class="power-icon">⏰</div>
+          <div class="power-title">FLEXIBLE HOURS</div>
+          <div class="power-sub">5:30 AM – 10:00 PM Daily</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Philosophy Section -->
+  <section id="about" class="section-padding bg-charcoal">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&q=80&w=1000" alt="Hercules Fitness World Gym Training" class="about-image" />
+          <div class="about-badge">
+            <div class="about-badge-num">100%</div>
+            <div class="about-badge-text">Dedicated To Progress</div>
+          </div>
+        </div>
+
+        <div>
+          <span class="section-eyebrow">OUR PHILOSOPHY</span>
+          <h2 class="section-title">TRAIN LIKE A CHAMPION</h2>
+          <div class="gold-divider" style="margin-left: 0;"></div>
+
+          <div class="about-text-content">
+            <p>
+              At Hercules Fitness World, fitness is built on consistency, discipline, and professional guidance.
+            </p>
+            <p>
+              Our mission is to help members unlock their full physical potential through structured training, modern equipment, and a motivating environment.
+            </p>
+            <p>
+              Whether your goal is muscle gain, fat loss, strength development, or overall fitness improvement, every workout is designed to move you forward.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-box">
+              <h4>Championship Culture</h4>
+              <p>Serious environment free from distractions.</p>
+            </div>
+            <div class="highlight-box">
+              <h4>Modern Machinery</h4>
+              <p>Biomechanically precise strength gear.</p>
+            </div>
+            <div class="highlight-box">
+              <h4>Personal Guidance</h4>
+              <p>Experienced coaches present daily.</p>
+            </div>
+            <div class="highlight-box">
+              <h4>Community Support</h4>
+              <p>Train alongside motivated athletes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities Section -->
+  <section id="facilities" class="section-padding bg-dark-surface">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">PREMIUM INFRASTRUCTURE</span>
+        <h2 class="section-title">A GYM BUILT FOR SERIOUS TRAINING</h2>
+        <div class="gold-divider"></div>
+        <p class="section-desc">State-of-the-art facilities equipped to support every phase of your strength and athletic development.</p>
+      </div>
+
+      <div class="facilities-grid">
+        <div class="facility-card">
+          <div class="facility-icon-wrap">🏋</div>
+          <h3 class="facility-title">Advanced Strength Equipment</h3>
+          <p class="facility-desc">Premium machines and free weights selected for maximum biomechanical efficiency and targeted muscular loading.</p>
+        </div>
+
+        <div class="facility-card">
+          <div class="facility-icon-wrap">💪</div>
+          <h3 class="facility-title">Dedicated Muscle Building Zone</h3>
+          <p class="facility-desc">Designed specifically for progressive strength training, heavy compound lifts, power racks, and dumbbell setups.</p>
+        </div>
+
+        <div class="facility-card">
+          <div class="facility-icon-wrap">🔥</div>
+          <h3 class="facility-title">Weight Loss & Transformation Support</h3>
+          <p class="facility-desc">Goal-oriented workout programs designed to maximize caloric expenditure and accelerate metabolic fat loss.</p>
+        </div>
+
+        <div class="facility-card">
+          <div class="facility-icon-wrap">⚡</div>
+          <h3 class="facility-title">Functional Fitness Training</h3>
+          <p class="facility-desc">Improve athletic ability, core stability, rotational power, and cardiovascular endurance with functional gear.</p>
+        </div>
+
+        <div class="facility-card">
+          <div class="facility-icon-wrap">🧼</div>
+          <h3 class="facility-title">Clean & Hygienic Facility</h3>
+          <p class="facility-desc">Rigorously maintained and sanitized workout environment ensuring comfort, hygiene, and maximum safety.</p>
+        </div>
+
+        <div class="facility-card">
+          <div class="facility-icon-wrap">👨</div>
+          <h3 class="facility-title">Professional Guidance</h3>
+          <p class="facility-desc">Support from experienced fitness trainers who ensure correct form, safety, and steady athletic progression.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Training Programs Section -->
+  <section id="programs" class="section-padding bg-charcoal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">TAILORED DISCIPLINE</span>
+        <h2 class="section-title">PROGRAMS THAT DELIVER RESULTS</h2>
+        <div class="gold-divider"></div>
+        <p class="section-desc">Structured training schedules engineered to produce visible physical transformations.</p>
+      </div>
+
+      <div class="programs-grid">
+        <!-- 1. Muscle Building -->
+        <div class="program-card">
+          <div class="program-img-wrap">
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&q=80&w=800" alt="Muscle Building Program" class="program-img" />
+            <span class="program-badge">Hypertrophy</span>
+          </div>
+          <div class="program-body">
+            <h3 class="program-title">💪 Muscle Building Program</h3>
+            <p class="program-desc">Structured volume training, progressive overload protocols, and nutrition guidelines engineered for lean muscular mass.</p>
+            <button class="btn btn-gold join-program-btn" data-program="Muscle Building">💪 Join Now</button>
+          </div>
+        </div>
+
+        <!-- 2. Fat Loss -->
+        <div class="program-card">
+          <div class="program-img-wrap">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&q=80&w=800" alt="Fat Loss Program" class="program-img" />
+            <span class="program-badge">Transformation</span>
+          </div>
+          <div class="program-body">
+            <h3 class="program-title">🔥 Fat Loss Program</h3>
+            <p class="program-desc">High-energy metabolic conditioning combined with strategic resistance workouts to shred fat while preserving muscular tone.</p>
+            <button class="btn btn-gold join-program-btn" data-program="Fat Loss">💪 Join Now</button>
+          </div>
+        </div>
+
+        <!-- 3. Strength Training -->
+        <div class="program-card">
+          <div class="program-img-wrap">
+            <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&q=80&w=800" alt="Strength Training" class="program-img" />
+            <span class="program-badge">Powerlifting</span>
+          </div>
+          <div class="program-body">
+            <h3 class="program-title">🏋 Strength Training</h3>
+            <p class="program-desc">Focus on heavy compound movements (squat, bench, deadlift) with heavy-duty barbells, plates, and power racks.</p>
+            <button class="btn btn-gold join-program-btn" data-program="Strength Training">💪 Join Now</button>
+          </div>
+        </div>
+
+        <!-- 4. Functional Fitness -->
+        <div class="program-card">
+          <div class="program-img-wrap">
+            <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&q=80&w=800" alt="Functional Fitness" class="program-img" />
+            <span class="program-badge">Athletic</span>
+          </div>
+          <div class="program-body">
+            <h3 class="program-title">⚡ Functional Fitness</h3>
+            <p class="program-desc">Enhance your agility, balance, stamina, and real-world strength using kettlebells, battle ropes, and plyometrics.</p>
+            <button class="btn btn-gold join-program-btn" data-program="Functional Fitness">💪 Join Now</button>
+          </div>
+        </div>
+
+        <!-- 5. Cardio Conditioning -->
+        <div class="program-card">
+          <div class="program-img-wrap">
+            <img src="https://images.unsplash.com/photo-1576678927484-cc909957088c?auto=format&fit=crop&q=80&w=800" alt="Cardio Conditioning" class="program-img" />
+            <span class="program-badge">Endurance</span>
+          </div>
+          <div class="program-body">
+            <h3 class="program-title">❤️ Cardio Conditioning</h3>
+            <p class="program-desc">Build heart health, stamina, and calorie output on modern treadmills, ellipticals, and stationary cardiovascular gear.</p>
+            <button class="btn btn-gold join-program-btn" data-program="Cardio Conditioning">💪 Join Now</button>
+          </div>
+        </div>
+
+        <!-- 6. Personal Training -->
+        <div class="program-card">
+          <div class="program-img-wrap">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&q=80&w=800" alt="Personal Training" class="program-img" />
+            <span class="program-badge">One-On-One</span>
+          </div>
+          <div class="program-body">
+            <h3 class="program-title">🎯 Personal Training</h3>
+            <p class="program-desc">Direct 1-on-1 coaching customized for your body type, goals, injury history, and target timeline for maximum results.</p>
+            <button class="btn btn-gold join-program-btn" data-program="Personal Training">💪 Join Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timings Section -->
+  <section id="timings" class="section-padding bg-dark-surface">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">ALWAYS AVAILABLE</span>
+        <h2 class="section-title">TRAIN ON YOUR SCHEDULE</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="timings-wrapper">
+        <span class="timings-badge">OPEN DAILY</span>
+        <div class="timings-time">5:30 AM – 10:00 PM</div>
+        <p class="timings-desc">Convenient timings designed for students, working professionals, and dedicated fitness enthusiasts in Suri.</p>
+        
+        <div style="margin-top: 2rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+          <span style="background: rgba(255,255,255,0.1); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem;">🌅 Morning: 5:30 AM – 11:00 AM</span>
+          <span style="background: rgba(255,255,255,0.1); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem;">🌙 Evening: 4:00 PM – 10:00 PM</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Power Stats Section -->
+  <section id="power-stats" class="section-padding bg-charcoal">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-number" data-target="4.8★">4.8★</div>
+          <div class="stat-label">Google Rating</div>
+        </div>
+
+        <div class="stat-box">
+          <div class="stat-number" data-target="82+">82+</div>
+          <div class="stat-label">Google Reviews</div>
+        </div>
+
+        <div class="stat-box">
+          <div class="stat-number" data-target="100%">100%</div>
+          <div class="stat-label">Commitment To Results</div>
+        </div>
+
+        <div class="stat-box">
+          <div class="stat-number" data-target="7">7 Days</div>
+          <div class="stat-label">Open Every Week</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Members Train Here -->
+  <section class="section-padding bg-dark-surface">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">THE HERCULES ADVANTAGE</span>
+        <h2 class="section-title">WHY MEMBERS CHOOSE HERCULES FITNESS WORLD</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-check">✓</div>
+          <div class="why-text">Professional Training Environment</div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-check">✓</div>
+          <div class="why-text">Modern Equipment</div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-check">✓</div>
+          <div class="why-text">Goal-Oriented Workouts</div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-check">✓</div>
+          <div class="why-text">Supportive Community</div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-check">✓</div>
+          <div class="why-text">Beginner To Advanced Friendly</div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-check">✓</div>
+          <div class="why-text">Real Results Focused</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Member Reviews Section -->
+  <section id="reviews" class="section-padding bg-charcoal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">TESTIMONIALS</span>
+        <h2 class="section-title">RESULTS BACKED BY MEMBERS</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="reviews-layout">
+        <div class="reviews-slider">
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-text">
+              "Members appreciate the professional atmosphere and serious training culture. Best gym in Suri for heavy lifting and muscle building!"
+            </p>
+            <div class="review-author">— Rahul Sharma · Verified Member</div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-text">
+              "Many people highlight the quality equipment and motivating workout environment. The machinery is smooth and well maintained."
+            </p>
+            <div class="review-author">— Amit Roy · Verified Member</div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-text">
+              "Members often mention the supportive trainers and consistent fitness progress. I lost 12kg in 4 months with their guided workout plan!"
+            </p>
+            <div class="review-author">— Priya Dutta · Verified Member</div>
+          </div>
+        </div>
+
+        <div class="rating-feature-card">
+          <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">⭐⭐⭐⭐⭐</div>
+          <div class="rating-big-num">4.8★</div>
+          <div style="font-size: 1.25rem; font-weight: 700; color: #FFFFFF; margin-top: 0.5rem;">Google Rating</div>
+          <div style="color: var(--color-gold); font-weight: 600; margin-bottom: 1.5rem;">82+ Reviews</div>
+          <p style="color: var(--color-text-muted); font-size: 0.95rem;">
+            Trusted By Serious Fitness Enthusiasts Across Suri
+          </p>
+          <a href="https://wa.me/919126524729" target="_blank" class="btn btn-gold" style="margin-top: 1.5rem; width: 100%;">
+            💬 Chat On WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transformation Gallery Section -->
+  <section id="gallery" class="section-padding bg-dark-surface">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">ATMOSPHERE & PROGRESS</span>
+        <h2 class="section-title">STRENGTH. DISCIPLINE. PROGRESS.</h2>
+        <div class="gold-divider"></div>
+        <p class="section-desc">Take a visual tour inside Suri's premier strength destination.</p>
+      </div>
+
+      <div class="gallery-filters">
+        <button class="gallery-filter-btn active" data-filter="all">All Photos</button>
+        <button class="gallery-filter-btn" data-filter="strength">Strength Training</button>
+        <button class="gallery-filter-btn" data-filter="freeweights">Free Weight Area</button>
+        <button class="gallery-filter-btn" data-filter="cardio">Cardio Zone</button>
+        <button class="gallery-filter-btn" data-filter="group">Group Workouts</button>
+        <button class="gallery-filter-btn" data-filter="interior">Gym Interior</button>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- 1 -->
+        <div class="gallery-item" data-category="strength">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=800" alt="Strength Training Area" />
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Strength Training Platform</span>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="gallery-item" data-category="freeweights">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&q=80&w=800" alt="Free Weight Area" />
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Heavy Free Weight Rack</span>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="gallery-item" data-category="cardio">
+          <img src="https://images.unsplash.com/photo-1576678927484-cc909957088c?auto=format&fit=crop&q=80&w=800" alt="Cardio Zone" />
+          <div class="gallery-overlay">
+            <span class="gallery-caption">High Intensity Cardio Zone</span>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="gallery-item" data-category="group">
+          <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&q=80&w=800" alt="Group Workouts" />
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Motivational Group Workouts</span>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="gallery-item" data-category="interior">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&q=80&w=800" alt="Gym Interior" />
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Powerhouse Gym Atmosphere</span>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="gallery-item" data-category="strength">
+          <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&q=80&w=800" alt="Fitness Motivation" />
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Championship Level Focus</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Popup Modal -->
+  <div id="galleryLightbox" class="lightbox-modal">
+    <span id="lightboxClose" class="lightbox-close">&times;</span>
+    <img id="lightboxImg" class="lightbox-content" src="" alt="Enlarged Gym View" />
+  </div>
+
+  <!-- Calorie & Workout Goal Calculator Widget -->
+  <section class="section-padding bg-navy-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">FITNESS UTILITY</span>
+        <h2 class="section-title">CALORIE & WORKOUT GOAL CALCULATOR</h2>
+        <div class="gold-divider"></div>
+        <p class="section-desc">Estimate your daily baseline calorie target to align with your strength or fat loss goals at Hercules Fitness World.</p>
+      </div>
+
+      <div class="calculator-card">
+        <form id="bmrCalculatorForm" class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="calcAge">Age (Years)</label>
+            <input type="number" id="calcAge" class="form-input" value="25" min="12" max="90" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="calcGender">Gender</label>
+            <select id="calcGender" class="form-select">
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="calcWeight">Weight (KG)</label>
+            <input type="number" id="calcWeight" class="form-input" value="70" min="30" max="250" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="calcHeight">Height (CM)</label>
+            <input type="number" id="calcHeight" class="form-input" value="172" min="100" max="230" required />
+          </div>
+
+          <div class="form-group full-width">
+            <label class="form-label" for="calcGoal">Primary Fitness Goal</label>
+            <select id="calcGoal" class="form-select">
+              <option value="muscle">Muscle Building & Strength Surplus (+400 kcal)</option>
+              <option value="fatloss">Fat Loss & Shredding Deficit (-500 kcal)</option>
+              <option value="maintenance">Body Recomposition & Maintenance</option>
+            </select>
+          </div>
+
+          <div class="form-group full-width">
+            <button type="submit" class="btn btn-gold" style="width: 100%;">
+              ⚡ Calculate My Targets
+            </button>
+          </div>
+        </form>
+
+        <div id="bmrResult"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join Us & Location Section -->
+  <section id="join" class="section-padding bg-charcoal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">VISIT OUR FACILITY</span>
+        <h2 class="section-title">START BUILDING A STRONGER YOU</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="join-grid">
+        <div class="map-card">
+          <iframe 
+            title="Hercules Fitness World Location Map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.883907572393!2d87.5222!3d23.91!2m3!1f0!1f0!2f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f72782a1df7a8d%3A0x6b3f7ef82fa98177!2sSuri%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+            width="100%" 
+            height="100%" 
+            style="border:0; min-height: 400px;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <div class="contact-card">
+          <div>
+            <h3 style="font-size: 1.5rem; color: var(--color-gold); margin-bottom: 1rem;">HERCULES FITNESS WORLD</h3>
+            <p style="color: var(--color-text-muted); margin-bottom: 1.5rem;">
+              The powerhouse gym for serious athletes and fitness enthusiasts in Suri.
+            </p>
+
+            <ul class="contact-info-list">
+              <li class="contact-info-item">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <strong>Address:</strong><br />
+                  Hercules Fitness World<br />
+                  Suri, West Bengal
+                </div>
+              </li>
+
+              <li class="contact-info-item">
+                <div class="contact-icon">📞</div>
+                <div>
+                  <strong>Phone:</strong><br />
+                  <a href="tel:+919126524729" style="color: var(--color-gold); text-decoration: none;">+91 91265 24729</a>
+                </div>
+              </li>
+
+              <li class="contact-info-item">
+                <div class="contact-icon">💬</div>
+                <div>
+                  <strong>WhatsApp:</strong><br />
+                  <a href="https://wa.me/919126524729" target="_blank" style="color: var(--color-gold); text-decoration: none;">+91 91265 24729</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://wa.me/919126524729" target="_blank" class="btn btn-whatsapp" style="flex: 1;">
+              💬 WhatsApp Now
+            </a>
+            <a href="tel:+919126524729" class="btn btn-navy" style="flex: 1;">
+              📞 Call Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Membership Enquiry Form -->
+  <section id="membership-form" class="section-padding bg-dark-surface">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">TAKE THE FIRST STEP</span>
+        <h2 class="section-title">MEMBERSHIP ENQUIRY FORM</h2>
+        <div class="gold-divider"></div>
+        <p class="section-desc">Fill in your details below to request membership information or schedule a walk-through at our Suri gym.</p>
+      </div>
+
+      <div class="form-card" style="max-width: 800px; margin: 0 auto;">
+        <form id="membershipEnquiryForm" class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="fullNameInput">Full Name *</label>
+            <input type="text" id="fullNameInput" class="form-input" placeholder="e.g. Rahul Sharma" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="mobileNumberInput">Mobile Number *</label>
+            <input type="tel" id="mobileNumberInput" class="form-input" placeholder="e.g. +91 91265 24729" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fitnessGoalSelect">Fitness Goal</label>
+            <select id="fitnessGoalSelect" class="form-select">
+              <option value="Muscle Building">Muscle Building</option>
+              <option value="Fat Loss">Fat Loss</option>
+              <option value="Strength Training">Strength Training</option>
+              <option value="Functional Fitness">Functional Fitness</option>
+              <option value="Cardio Conditioning">Cardio Conditioning</option>
+              <option value="Personal Training">Personal Training</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fitnessLevelSelect">Current Fitness Level</label>
+            <select id="fitnessLevelSelect" class="form-select">
+              <option value="Beginner">Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced">Advanced</option>
+            </select>
+          </div>
+
+          <div class="form-group full-width">
+            <label class="form-label" for="preferredTimeSelect">Preferred Training Time</label>
+            <select id="preferredTimeSelect" class="form-select">
+              <option value="Early Morning (5:30 AM - 8:00 AM)">Early Morning (5:30 AM - 8:00 AM)</option>
+              <option value="Morning (8:00 AM - 11:00 AM)">Morning (8:00 AM - 11:00 AM)</option>
+              <option value="Evening (4:00 PM - 7:00 PM)">Evening (4:00 PM - 7:00 PM)</option>
+              <option value="Night (7:00 PM - 10:00 PM)">Night (7:00 PM - 10:00 PM)</option>
+            </select>
+          </div>
+
+          <div class="form-group full-width">
+            <label class="form-label" for="messageInput">Message (Optional)</label>
+            <textarea id="messageInput" class="form-textarea" rows="4" placeholder="Any specific questions or goals you'd like to share?"></textarea>
+          </div>
+
+          <div class="form-group full-width">
+            <button type="submit" class="btn btn-gold" style="width: 100%; padding: 1rem;">
+              💪 Request Membership
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 style="font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 900; color: #FFFFFF; margin-bottom: 1rem;">
+        YOUR STRONGEST VERSION STARTS HERE
+      </h2>
+      <p style="color: var(--color-text-muted); font-size: 1.2rem; max-width: 650px; margin: 0 auto 2.5rem auto;">
+        Join a gym where dedication, strength, and progress are part of every workout.
+      </p>
+
+      <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+        <a href="#membership-form" class="btn btn-gold">💪 Join Now</a>
+        <a href="https://wa.me/919126524729" target="_blank" class="btn btn-whatsapp">💬 WhatsApp</a>
+        <a href="tel:+919126524729" class="btn btn-navy">📞 Call Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="brand-logo" style="margin-bottom: 1rem;">
+            <div class="brand-icon">H</div>
+            <div>
+              <div class="brand-title">HERCULES</div>
+              <div class="brand-subtitle">FITNESS WORLD</div>
+            </div>
+          </a>
+          <p>
+            A Powerhouse Gym Built For Members Who Train Seriously.
+            Providing top-tier strength equipment, expert coaching, and a result-driven environment in Suri.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-links-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Philosophy</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#programs">Training Programs</a></li>
+            <li><a href="#timings">Gym Timings</a></li>
+            <li><a href="#gallery">Transformation Gallery</a></li>
+            <li><a href="#reviews">Member Reviews</a></li>
+            <li><a href="#join">Contact & Map</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-links-title">Contact & Rating</h4>
+          <div style="font-size: 0.95rem; line-height: 1.8;">
+            <p>📍 Suri, West Bengal</p>
+            <p>📞 Phone: <a href="tel:+919126524729" style="color: var(--color-gold);">+91 91265 24729</a></p>
+            <p>💬 WhatsApp: <a href="https://wa.me/919126524729" target="_blank" style="color: #25D366;">+91 91265 24729</a></p>
+            <p>⭐ Rating: <strong>4.8★</strong> from <strong>82 Reviews</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © 2026 Hercules Fitness World, Suri. All Rights Reserved.
+        </div>
+        <div>
+          Built for Strength · Driven by Results
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
